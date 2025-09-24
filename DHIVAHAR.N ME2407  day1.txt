@@ -1,0 +1,30 @@
+#include <stdio.h>
+int a,b,c,d,total,avg;
+int main() {
+    printf("Enter the number a:");
+    scanf("%d",&a);
+    printf("Enter the number b:");
+    scanf("%d",&b);
+    printf("Enter the number c:");
+    scanf("%d",&c);
+    printf("Enter the number d:");
+    scanf("%d",&d);
+    total=(a+b+c+d);
+    avg=(a+b+c+d)/4;
+    printf("Total:%d\n",total);
+    printf("Avg:%d\n",avg);
+
+    return 0;
+}
+
+out put:
+
+Enter the number a:100
+Enter the number b:98
+Enter the number c:97
+Enter the number d:68
+Total:363
+Avg:90
+
+
+=== Code Execution Successful ===
